@@ -1,3 +1,5 @@
+> Session-based time tracking for Week 44
+
 **October 27 - November 2, 2025**
 
 | Day | Date       | Start | End   | Lunch | Activity        | Hours |

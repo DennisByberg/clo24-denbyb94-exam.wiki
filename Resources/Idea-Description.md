@@ -1,3 +1,5 @@
+> Initial project concept and vision for full-stack platform
+
 ## 📋 Project Title
 
 **Full-stack web platform for ESS Group's new facility - From .NET to Python**

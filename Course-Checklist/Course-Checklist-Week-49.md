@@ -1,3 +1,5 @@
+> Course requirements and deadlines for Week 49 (Dec 1-7, 2025)
+
 ## 📌 Weekly Tasks (Ongoing)
 
 - [ ] Create slide deck for presentation

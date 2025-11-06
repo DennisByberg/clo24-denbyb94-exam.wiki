@@ -1,3 +1,5 @@
+> Course requirements and deadlines for Week 45 (Nov 3-9, 2025)
+
 ## 📌 Weekly Tasks (Ongoing)
 
 - [x] I have read feedback from mini-idea.

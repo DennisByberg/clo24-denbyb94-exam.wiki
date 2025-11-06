@@ -1,3 +1,5 @@
+> Detailed project planning with milestones, risks, and deliverables
+
 **Student:** Dennis Byberg  
 **Date:** 2025-11-05  
 **Repo:** [`github.com/DennisByberg/clo24-denbyb94-exam`](https://github.com/DennisByberg/clo24-denbyb94-exam)  

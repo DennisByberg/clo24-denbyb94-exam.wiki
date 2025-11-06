@@ -1,3 +1,5 @@
+> Session-based time tracking for Week 45
+
 **November 3-9, 2025**
 
 | Day | Date       | Start | End   | Lunch | Activity        | Hours  |

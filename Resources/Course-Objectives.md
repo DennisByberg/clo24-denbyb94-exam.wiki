@@ -1,3 +1,5 @@
+> Course goals and learning outcomes for CLO24 exam project
+
 ## 📋 Overview
 
 This document outlines the key learning objectives and expectations for the cloud development course project.

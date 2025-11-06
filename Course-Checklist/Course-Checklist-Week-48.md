@@ -1,3 +1,5 @@
+> Course requirements and deadlines for Week 48 (Nov 24-30, 2025)
+
 ## 📌 Weekly Tasks (Ongoing)
 
 - [ ] Prepare progress report #2

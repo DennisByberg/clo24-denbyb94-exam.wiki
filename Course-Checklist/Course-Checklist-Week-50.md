@@ -1,3 +1,5 @@
+> Course requirements and deadlines for Week 50 (Dec 8-14, 2025)
+
 ## 📌 Weekly Tasks (Ongoing)
 
 - [ ] Finalize final report

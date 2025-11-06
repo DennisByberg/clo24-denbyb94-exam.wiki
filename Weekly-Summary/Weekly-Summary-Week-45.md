@@ -1,3 +1,5 @@
+> Reflection and accomplishments for Week 45 (Nov 3-9, 2025)
+
 ## 📋 Overview
 
 _Will be completed by Friday, November 7, 2025_

@@ -1,3 +1,5 @@
+> Course requirements and deadlines for Week 44 (Oct 27 - Nov 2, 2025)
+
 ## 📌 Weekly Tasks (Ongoing)
 
 - [x] At least one tech/resource link per student saved in document.

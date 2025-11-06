@@ -1,3 +1,5 @@
+> Course requirements and deadlines for Week 47 (Nov 17-23, 2025)
+
 ## 📌 Weekly Tasks (Ongoing)
 
 - [ ] Work on report disposition
