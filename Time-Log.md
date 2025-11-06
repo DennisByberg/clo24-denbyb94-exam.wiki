@@ -2,7 +2,7 @@ Track of all work hours spent on the project.
 **Project Total:** 52h
 
 ---
-## Week 45
+## 📅 Week 45
 | Day | Date       | Start | End   | Lunch | Activity     | Hours |
 | --- | ---------- | ----- | ----- | ----- | ------------ | ----- |
 | Mon | 2025-11-03 | 09:00 | 16:00 | 1h    | Project work | 6h    |
@@ -16,7 +16,7 @@ Track of all work hours spent on the project.
 
 ---
 
-## Week 44
+## 📅 Week 44
 | Day | Date       | Start | End   | Lunch | Activity     | Hours |
 | --- | ---------- | ----- | ----- | ----- | ------------ | ----- |
 | Mon | 2025-10-27 | 09:00 | 15:00 | 1h    | Project work | 5h    |
