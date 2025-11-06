@@ -1,4 +1,4 @@
-> Project documentation and progress tracking for Dennis Byberg (denbyb94)
+> _Project documentation and progress tracking for Dennis Byberg (denbyb94)_
 
 ## 🔗 Project Links
 
