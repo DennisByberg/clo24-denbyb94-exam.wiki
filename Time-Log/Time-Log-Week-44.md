@@ -1,5 +1,3 @@
-## 📅 ~~Week 44 - Time-Log~~
-
 | Day | Date       | Start | End   | Lunch | Activity        | Hours |
 | --- | ---------- | ----- | ----- | ----- | --------------- | ----- |
 | Mon | 2025-10-27 | 09:00 | 15:00 | 1h    | Project work    | 5h    |

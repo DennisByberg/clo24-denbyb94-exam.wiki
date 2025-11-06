@@ -1,5 +1,3 @@
-# 📅 Week 45 - Time-Log
-
 | Day | Date       | Start | End   | Lunch | Activity        | Hours  |
 | --- | ---------- | ----- | ----- | ----- | --------------- | ------ |
 | Mon | 2025-11-03 | 09:00 | 16:00 | 1h    | Project work    | 6h     |
