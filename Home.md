@@ -1,5 +1,7 @@
-[Main Repository](https://github.com/DennisByberg/clo24-denbyb94-exam) - Source code and project files  
-[Project Board](https://github.com/users/DennisByberg/projects/14) - Task tracking and development progress
+## 🔗 Project Links
+
+- [Main Repository](https://github.com/DennisByberg/clo24-denbyb94-exam) - Source code and project files
+- [Project Board](https://github.com/users/DennisByberg/projects/14) - Task tracking and development progress
 
 ## 📚 Resources
 
