@@ -1,5 +1,3 @@
-Welcome to the wiki for my exam-work!
-
 ## 📦 Repository
 
 - [Main Repository](https://github.com/DennisByberg/clo24-denbyb94-exam) - Source code and project files
@@ -10,21 +8,17 @@ Welcome to the wiki for my exam-work!
 
 ## 📝 Weekly Summaries
 
-| Week    | Period               | Status         | Details                         |
-| ------- | -------------------- | -------------- | ------------------------------- |
-| Week 45 | Nov 3-9, 2025        | 🔄 In Progress | [View Summary](Week-45-Summary) |
-| Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | [View Summary](Week-44-Summary) |
+| Week    | Period               | Status         | Details                                |
+| ------- | -------------------- | -------------- | -------------------------------------- |
+| Week 45 | Nov 3-9, 2025        | 🔄 In Progress | [View Summary](Weekly-Summary-Week-45) |
+| Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | [View Summary](Weekly-Summary-Week-44) |
 
----
-
-## ✅ Sprint Checklists
+## ✅ Course Checklists
 
 | Week    | Period               | Status         | Details                                    |
 | ------- | -------------------- | -------------- | ------------------------------------------ |
-| Week 45 | Nov 3-9, 2025        | 🔄 In Progress | [View Checklist](Sprint-Checklist-Week-45) |
-| Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | [View Checklist](Sprint-Checklist-Week-44) |
-
----
+| Week 45 | Nov 3-9, 2025        | 🔄 In Progress | [View Checklist](Course-Checklist-Week-45) |
+| Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | [View Checklist](Course-Checklist-Week-44) |
 
 ## ⏰ Time Log
 

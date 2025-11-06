@@ -1,6 +1,6 @@
-# 📅 Week 44 - Sprint Checklist
+# 📅 Week 44 - Course Checklist
 
-_Here I track my sprint checklist for week 44, covering ongoing tasks and specific deadlines._
+_Here I track course requirements and school deadlines for week 44._
 
 ## 📌 Weekly Tasks (Ongoing)
 
