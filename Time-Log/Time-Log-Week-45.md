@@ -9,11 +9,11 @@
 |     |            | 21:20 | 23:33 | -     | Python research | 2h     |
 | Wed | 2025-11-05 | 09:00 | 16:00 | 1h    | Project work    | 6h     |
 | Thu | 2025-11-06 | 10:15 | 16:03 | 1h    | Project work    | 4h 48m |
-|     |            | 19:10 | -     | -     | Project work    | -      |
+|     |            | 19:10 | 22:17 | -     | Project work    | 3h 7m  |
 | Fri | 2025-11-07 | -     | -     | -     | Off             | 0h     |
 | Sat | 2025-11-08 | -     | -     | -     | Off             | 0h     |
 | Sun | 2025-11-09 | -     | -     | -     | Off             | 0h     |
 
-**Total:** 24h 48m
+**Total:** 27h 55m
 
 [Back to Home](Home)
