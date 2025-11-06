@@ -2,15 +2,34 @@
 
 Detta är huvudsidan för tidsloggning av projektarbete.
 
-## Veckosammanfattningar
+---
 
-### Week 45 (November 4-10, 2024)
-- [Week 45 Time Log](Time-Log-Week-45) - Detaljerad tidslogg för vecka 45
+## 📅 Veckosammanfattningar
 
-## Månadssammanfattningar
+| Vecka | Period | Timmar | Länk |
+|-------|--------|--------|------|
+| Week 45 | November 4-10, 2025 | 26h | [📊 Detaljerad logg](Time-Log-Week-45) |
 
-*Kommer att uppdateras månadsvis*
+---
 
-## Totalt antal timmar
+## 📊 Månadssammanfattningar
 
-*Automatiskt beräknat från veckorapporter*
+| Månad | Totalt | Status |
+|-------|--------|--------|
+| November 2025 | 26h (pågående) | 🔄 Aktiv |
+
+---
+
+## 🎯 Projektöversikt
+
+**Totalt antal timmar:** 26h  
+**Genomsnitt per vecka:** 26h  
+**Senast uppdaterad:** Week 45
+
+---
+
+## 📋 Kommande veckor
+
+- Week 46: Planerad
+- Week 47: Planerad
+- Week 48: Planerad
