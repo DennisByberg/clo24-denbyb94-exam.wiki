@@ -1,5 +1,3 @@
-# Time Log
-
 Track of all work hours spent on the project.
 
 ## Weeks
