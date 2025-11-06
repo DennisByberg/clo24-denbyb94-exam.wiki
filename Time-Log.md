@@ -15,6 +15,8 @@ Track of all work hours spent on the project.
 | Sun       | 2025-11-09 | -     | -     | -     | Off             | 0h      |
 | **Total** |            |       |       |       |                 | **26h** |
 
+---
+
 ## 📅 ~~Week 44~~
 
 | Day       | Date       | Start | End   | Lunch | Activity        | Hours   |
