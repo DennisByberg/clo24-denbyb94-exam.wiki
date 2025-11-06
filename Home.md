@@ -1,6 +1,12 @@
 [Main Repository](https://github.com/DennisByberg/clo24-denbyb94-exam) - Source code and project files  
 [Project Board](https://github.com/users/DennisByberg/projects/14) - Task tracking and development progress
 
+## 📚 Resources
+
+- [Course Objectives](Course-Objectives) - Course goals and learning outcomes
+- [Idea Description](Idea-Description) - Project concept and vision
+- [Project Plan](Project-Plan) - Detailed project planning and scope
+
 ## 📝 Weekly Summaries
 
 | Week    | Period               | Status         | Details                                |
