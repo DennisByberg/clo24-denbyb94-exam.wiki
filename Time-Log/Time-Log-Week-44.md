@@ -1,3 +1,5 @@
+_Here I log my hours for week 44. This covers the period between October 27 - November 2, 2025._
+
 | Day | Date       | Start | End   | Lunch | Activity        | Hours |
 | --- | ---------- | ----- | ----- | ----- | --------------- | ----- |
 | Mon | 2025-10-27 | 09:00 | 15:00 | 1h    | Project work    | 5h    |
@@ -11,3 +13,7 @@
 | Sun | 2025-11-02 | -     | -     | -     | Off             | 0h    |
 
 **Week Total:** 32h
+
+---
+
+[← Back to Home](Home)
