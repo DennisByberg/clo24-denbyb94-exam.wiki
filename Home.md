@@ -1,3 +1,5 @@
+> This is the Home wiki page for the CLO24 exam project by Dennis Byberg (denbyb94). Here you can find important links, resources, weekly summaries, course checklists, and time logs related to the project.
+
 ## 🔗 Project Links
 
 - [Main Repository](https://github.com/DennisByberg/clo24-denbyb94-exam) - Source code and project files
