@@ -1,5 +1,3 @@
-# clo24-denbyb-exam - Wiki
-
 Welcome to the wiki for my exam-work!
 
 ## 📋 Pages
