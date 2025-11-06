@@ -1,6 +1,6 @@
-# ESS Group Booking - Project Wiki
+# clo24-denbyb-exam - Wiki
 
-Welcome to the wiki for the ESS Group Booking project!
+Welcome to the wiki for my exam-work!
 
 ## 📋 Pages
 
