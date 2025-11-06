@@ -8,10 +8,6 @@ Welcome to the wiki for my exam-work!
 
 - **[Project Board](https://github.com/users/DennisByberg/projects/14)** - Task tracking and development progress
 
-## 📚 Documentation (Wiki)
-
----
-
 ## 📝 Weekly Summaries
 
 | Week    | Period               | Status         | Details                         |
@@ -19,15 +15,11 @@ Welcome to the wiki for my exam-work!
 | Week 45 | Nov 3-9, 2025        | 🔄 In Progress | [View Summary](Week-45-Summary) |
 | Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | [View Summary](Week-44-Summary) |
 
----
-
 ## ⏰ Time Log
 
-**Project Total:** 56h 48m
-
-### Weekly Time Logs
-
-| Week    | Period               | Status         | Hours   | Details                 |
-| ------- | -------------------- | -------------- | ------- | ----------------------- |
-| Week 45 | Nov 3-9, 2025        | 🔄 In Progress | 24h 48m | [View Details](Time-Log-Week-45) |
-| Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | 32h     | [View Details](Time-Log-Week-44) |
+| Week              | Period               | Status         | Hours       | Details                          |
+| ----------------- | -------------------- | -------------- | ----------- | -------------------------------- |
+| Week 45           | Nov 3-9, 2025        | 🔄 In Progress | 24h 48m     | [View Details](Time-Log-Week-45) |
+| Week 44           | Oct 27 - Nov 2, 2025 | ✅ Completed   | 32h         | [View Details](Time-Log-Week-44) |
+|                   |                      |                |             |                                  |
+| **Project Total** |                      |                | **56h 48m** |                                  |

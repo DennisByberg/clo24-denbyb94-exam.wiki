@@ -1,5 +1,3 @@
-_Here I summarize my weekly progress, reflections, and accomplishments for week 45._
-
 ## 📋 Overview
 
 _Will be completed by Friday, November 7, 2025_
@@ -31,4 +29,4 @@ _Will be completed by Friday, November 7, 2025_
 
 ---
 
-[← Back to Home](Home)
+[Back to Home](Home)
