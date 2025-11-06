@@ -14,6 +14,4 @@
 
 **Total:** 32h
 
----
-
 [Back to Home](Home)

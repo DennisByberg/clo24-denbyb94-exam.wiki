@@ -29,6 +29,4 @@ Special thanks to [Niklas Häll](https://github.com/mymh13) who gave me the idea
 
 Initialize the Next.js frontend project with TypeScript, set up basic routing and page structure, implement frontend linting in CI/CD pipeline, create time tracking documentation, and finalize the project plan with supervisor feedback.
 
----
-
 [← Back to Home](Home)

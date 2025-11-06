@@ -56,3 +56,5 @@ Contact ESS Group to verify that the project plan aligns with their expectations
 > **Marcus Medina Ramirez** • Personal Campus Mölndal • Oct 28
 >
 > Sounds like a good plan, next.js isn't that scary to get into, I think python might feel more confusing. Go hard with SRP and it will work out.
+
+[Back to Home](Home)

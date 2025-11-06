@@ -14,6 +14,4 @@
 
 **Total:** 24h 48m
 
----
-
 [Back to Home](Home)
