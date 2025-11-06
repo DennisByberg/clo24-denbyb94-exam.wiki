@@ -10,10 +10,16 @@
 
 ## ✅ Course Checklists
 
-| Week    | Period               | Status         | Details                                    |
-| ------- | -------------------- | -------------- | ------------------------------------------ |
-| Week 45 | Nov 3-9, 2025        | 🔄 In Progress | [View Checklist](Course-Checklist-Week-45) |
-| Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | [View Checklist](Course-Checklist-Week-44) |
+| Week    | Period             | Status         | Details                                    |
+| ------- | ------------------ | -------------- | ------------------------------------------ |
+| Week 51 | Dec 15-21, 2025    | ⏳ Upcoming    | [View Checklist](Course-Checklist-Week-51) |
+| Week 50 | Dec 8-14, 2025     | ⏳ Upcoming    | [View Checklist](Course-Checklist-Week-50) |
+| Week 49 | Dec 1-7, 2025      | ⏳ Upcoming    | [View Checklist](Course-Checklist-Week-49) |
+| Week 48 | Nov 24-30, 2025    | ⏳ Upcoming    | [View Checklist](Course-Checklist-Week-48) |
+| Week 47 | Nov 17-23, 2025    | ⏳ Upcoming    | [View Checklist](Course-Checklist-Week-47) |
+| Week 46 | Nov 10-16, 2025    | ⏳ Upcoming    | [View Checklist](Course-Checklist-Week-46) |
+| Week 45 | Nov 3-9, 2025      | 🔄 In Progress | [View Checklist](Course-Checklist-Week-45) |
+| Week 44 | Oct 27-Nov 2, 2025 | ✅ Completed   | [View Checklist](Course-Checklist-Week-44) |
 
 ## ⏰ Time Log
 

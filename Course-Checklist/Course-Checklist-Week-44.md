@@ -1,7 +1,3 @@
-# 📅 Week 44 - Course Checklist
-
-_Here I track course requirements and school deadlines for week 44._
-
 ## 📌 Weekly Tasks (Ongoing)
 
 - [x] At least one tech/resource link per student saved in document.
@@ -17,6 +13,4 @@ _Here I track course requirements and school deadlines for week 44._
 - [x] I have read feedback in Classroom.
 - [x] Updated mini-idea with any adjustments.
 
----
-
-[🏠 Back to Home](Home)
+[Back to Home](Home)

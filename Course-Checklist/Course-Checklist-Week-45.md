@@ -1,7 +1,3 @@
-# 📅 Week 45 - Course Checklist
-
-_Here I track course requirements and school deadlines for week 45._
-
 ## 📌 Weekly Tasks (Ongoing)
 
 - [x] I have read feedback from mini-idea.
@@ -17,6 +13,4 @@ _Here I track course requirements and school deadlines for week 45._
 
 - [ ] Finalize weekly summary (Overview, Reflection, Acknowledgments, Next Steps).
 
----
-
-[🏠 Back to Home](Home)
+[Back to Home](Home)
