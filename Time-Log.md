@@ -1,4 +1,5 @@
 Track of all work hours spent on the project.
+
 **Project Total:** 58h
 
 ---
