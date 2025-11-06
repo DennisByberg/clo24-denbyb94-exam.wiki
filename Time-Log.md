@@ -1,5 +1,6 @@
-# Track of all work hours spent on the project.
+Track of all work hours spent on the project.
 **Project Total:** 58h
+
 ---
 ## 📅 Week 45
 | Day | Date       | Start | End   | Lunch | Activity        | Hours |
