@@ -1,6 +1,5 @@
 Track of all work hours spent on the project.
-
-## **Project Total:** 58h
+**Project Total:** 58h
 
 ## 📅 Week 45
 
