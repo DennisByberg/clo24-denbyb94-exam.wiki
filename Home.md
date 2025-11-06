@@ -10,7 +10,14 @@ Welcome to the wiki for my exam-work!
 
 ## 📚 Documentation (Wiki)
 
-- [Weekly Summary](Weekly-Summary) - Weekly reflections and progress
+---
+
+## 📝 Weekly Summaries
+
+| Week    | Period               | Status         | Details                         |
+| ------- | -------------------- | -------------- | ------------------------------- |
+| Week 45 | Nov 3-9, 2025        | 🔄 In Progress | [View Summary](Week-45-Summary) |
+| Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | [View Summary](Week-44-Summary) |
 
 ---
 
