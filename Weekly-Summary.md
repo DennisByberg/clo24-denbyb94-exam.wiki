@@ -4,7 +4,7 @@ Track of weekly progress and reflections throughout the project.
 
 ## Week 45
 
-**📋 Overview**
+### 📋 Overview
 
 _Will be completed by Friday, November 7, 2025_
 
