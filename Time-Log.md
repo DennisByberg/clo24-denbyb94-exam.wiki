@@ -13,11 +13,12 @@ Track of all work hours spent on the project.
 |     |            | 21:20 | 23:33 | -     | Python research | 2h     |
 | Wed | 2025-11-05 | 09:00 | 16:00 | 1h    | Project work    | 6h     |
 | Thu | 2025-11-06 | 10:15 | 16:03 | 1h    | Project work    | 4h 48m |
+|     |            | 19:10 | -     | -     | Project work    | -      |
 | Fri | 2025-11-07 | -     | -     | -     | Off             | 0h     |
 | Sat | 2025-11-08 | -     | -     | -     | Off             | 0h     |
 | Sun | 2025-11-09 | -     | -     | -     | Off             | 0h     |
 
-**Week Total: 24h 48m**
+**Week Total:** 24h 48m
 
 ---
 
@@ -35,4 +36,4 @@ Track of all work hours spent on the project.
 | Sat | 2025-11-01 | -     | -     | -     | Off             | 0h    |
 | Sun | 2025-11-02 | -     | -     | -     | Off             | 0h    |
 
-**Week Total: 32h**
+**Week Total:** 32h
