@@ -24,6 +24,6 @@ Track of all work hours spent on the project.
 | Wed | 2025-10-29 | 09:00 | 16:00 | 1h    | Project work | 6h    |
 | Thu | 2025-10-30 | 09:00 | 16:00 | 1h    | Project work | 6h    |
 | Fri | 2025-10-31 | 09:00 | 16:00 | 1h    | Project work | 6h    |
-| Sat | 2025-11-01 |       |       |       |              | 0h    |
-| Sun | 2025-11-02 |       |       |       |              | 0h    |
+| Sat | 2025-11-01 | -     | -     | -     | Off          | 0h    |
+| Sun | 2025-11-02 | -     | -     | -     | Off          | 0h    |
 **Week Total:** 28h
