@@ -1,4 +1,4 @@
-**Period:** Oct 28 - Nov 3, 2024
+**Period:** Oct 27 - Nov 2, 2025
 
 | Date       | Start | End   | Lunch | Activity     | Hours |
 | ---------- | ----- | ----- | ----- | ------------ | ----- |
