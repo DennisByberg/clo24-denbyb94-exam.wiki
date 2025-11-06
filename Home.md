@@ -29,5 +29,5 @@ Welcome to the wiki for my exam-work!
 
 | Week    | Period               | Status         | Hours   | Details                 |
 | ------- | -------------------- | -------------- | ------- | ----------------------- |
-| Week 45 | Nov 3-9, 2025        | 🔄 In Progress | 24h 48m | [View Details](Week-45) |
-| Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | 32h     | [View Details](Week-44) |
+| Week 45 | Nov 3-9, 2025        | 🔄 In Progress | 24h 48m | [View Details](Time-Log-Week-45) |
+| Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | 32h     | [View Details](Time-Log-Week-44) |
