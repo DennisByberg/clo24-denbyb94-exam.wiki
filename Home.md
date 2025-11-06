@@ -15,6 +15,17 @@ Welcome to the wiki for my exam-work!
 | Week 45 | Nov 3-9, 2025        | 🔄 In Progress | [View Summary](Week-45-Summary) |
 | Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | [View Summary](Week-44-Summary) |
 
+---
+
+## ✅ Sprint Checklists
+
+| Week    | Period               | Status         | Details                                    |
+| ------- | -------------------- | -------------- | ------------------------------------------ |
+| Week 45 | Nov 3-9, 2025        | 🔄 In Progress | [View Checklist](Sprint-Checklist-Week-45) |
+| Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | [View Checklist](Sprint-Checklist-Week-44) |
+
+---
+
 ## ⏰ Time Log
 
 | Week    | Period               | Status         | Hours   | Details                          |
