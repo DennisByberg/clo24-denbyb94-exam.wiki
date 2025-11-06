@@ -1,4 +1,4 @@
-_Here I log my hours for week 45. This covers the period between November 3-9, 2025._
+**November 3-9, 2025**
 
 | Day | Date       | Start | End   | Lunch | Activity        | Hours  |
 | --- | ---------- | ----- | ----- | ----- | --------------- | ------ |
@@ -12,8 +12,8 @@ _Here I log my hours for week 45. This covers the period between November 3-9, 2
 | Sat | 2025-11-08 | -     | -     | -     | Off             | 0h     |
 | Sun | 2025-11-09 | -     | -     | -     | Off             | 0h     |
 
-**Week Total:** 24h 48m
+**Total:** 24h 48m
 
 ---
 
-[← Back to Home](Home)
+[⬅️ Back to Home](Home)
