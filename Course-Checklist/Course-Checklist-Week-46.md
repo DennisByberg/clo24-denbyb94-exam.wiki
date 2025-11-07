@@ -8,6 +8,8 @@
 
 ## 📅 Friday (Nov 14)
 
-- [ ] **Förstudie/PoC + risklogg & progresslogg** - Submit to Classroom by 15:00
+- [ ] Förstudie/PoC + risklogg & progresslogg [[**Deadline: 15:00**]()]
 
-[Back to Home](Home)
+## 📅 Sunday (Nov 16)
+
+- [ ] Finalize weekly summary [[**Deadline: 23:59 (Sprint 2 end)**]()][Back to Home](Home)

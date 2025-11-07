@@ -2,31 +2,22 @@
 
 ## 📋 Overview
 
-_Will be completed by Friday, November 7, 2025_
+_Will be completed by Sunday, November 9, 2025 (Sprint 1 end)_
 
 ## ✅ Completed Activities
 
-- Created and finalized project plan document with supervisor feedback
-- Submitted backlog and project plan to Classroom before deadline
-- Setup Development Branch
-- Populated GitHub project backlog with tasks
-- Organized backlog into sprints with proper status columns (Todo, In Progress, Pre-Prod, Done)
-- Implemented GitHub Actions workflow for automatic project board updates
-  - Issues automatically move to Pre-Prod when pushed to `dev` branch
-  - Issues automatically move to Done and close when pushed to `main` branch
-- Set up Personal Access Token for GitHub Projects v2 API access
-- Updated sprint checklist and weekly documentation structure
+_Will be completed by Sunday, November 9, 2025 (Sprint 1 end)_
 
 ## 💭 Reflection
 
-_Will be completed by Friday, November 7, 2025_
+_Will be completed by Sunday, November 9, 2025 (Sprint 1 end)_
 
 ## 🙏 Acknowledgments
 
-_Will be completed by Friday, November 7, 2025_
+_Will be completed by Sunday, November 9, 2025 (Sprint 1 end)_
 
 ## 🚀 Next Steps (Week 46)
 
-_Will be completed by Friday, November 7, 2025_
+_Will be completed by Sunday, November 9, 2025 (Sprint 1 end)_
 
 [Back to Home](Home)

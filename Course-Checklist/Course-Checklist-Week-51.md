@@ -8,6 +8,10 @@
 
 ## 📅 Friday (Dec 19)
 
-- [ ] **Opposition & slutreflektion** - Submit to Classroom by 15:00
+- [ ] Opposition & slutreflektion [[**Deadline: 15:00**]()]
+
+## 📅 Sunday (Dec 21)
+
+- [ ] Finalize weekly summary [[**Deadline: 23:59 (Sprint 7 end)**]()]
 
 [Back to Home](Home)

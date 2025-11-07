@@ -7,6 +7,10 @@
 
 ## 📅 Friday (Nov 21)
 
-- [ ] **Rapportdisposition + åtgärdslista** - Submit to Classroom by 16:00
+- [ ] Rapportdisposition + åtgärdslista [[**Deadline: 16:00**]()]
+
+## 📅 Sunday (Nov 23)
+
+- [ ] Finalize weekly summary [[**Deadline: 23:59 (Sprint 3 end)**]()]
 
 [Back to Home](Home)

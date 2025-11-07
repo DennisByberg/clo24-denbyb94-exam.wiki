@@ -9,10 +9,15 @@
 
 ## 📅 Thursday (Nov 6)
 
-- [x] Submit backlog and project plan to Classroom (deadline 23:59).
+- [x] Submit backlog and project plan to Classroom [[**Deadline: 23:59**]()]
 
-## 📅 Friday (Nov 7)
+## 📅 Friday (Nov 8)
 
-- [ ] Finalize weekly summary (Overview, Reflection, Acknowledgments, Next Steps).
+- [ ] Sprint Demo: 5-min demo + 2 min frågor per student
+- [ ] Anteckna highlights och blockerare inför nästa vecka
+
+## 📅 Sunday (Nov 9)
+
+- [ ] Finalize weekly summary [[**Deadline: 23:59**]()]
 
 [Back to Home](Home)

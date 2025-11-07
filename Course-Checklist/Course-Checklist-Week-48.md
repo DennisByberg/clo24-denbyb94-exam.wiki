@@ -7,6 +7,10 @@
 
 ## 📅 Friday (Nov 28)
 
-- [ ] **Progressrapport #2 + QA-plan** - Submit to Classroom by 15:00
+- [ ] Progressrapport #2 + QA-plan [[**Deadline: 15:00**]()]
+
+## 📅 Sunday (Nov 30)
+
+- [ ] Finalize weekly summary [[**Deadline: 23:59 (Sprint 4 end)**]()]
 
 [Back to Home](Home)

@@ -8,7 +8,7 @@
 
 ## 📅 Tuesday (Oct 28)
 
-- [x] Posted mini-idea & vision according to template (deadline 23:59).
+- [x] Posted mini-idea & vision according to template [[**Deadline: 23:59**]()]
 
 ## 📅 Friday (Nov 1)
 

@@ -9,10 +9,14 @@
 
 ## 📅 Thursday (Dec 11)
 
-- [ ] **Slutrapport + engelskt abstract + bilagor** - Submit to Classroom by 16:00
+- [ ] Slutrapport + engelskt abstract + bilagor [[**Deadline: 16:00**]()]
 
 ## 📅 Thursday-Monday (Dec 12, 15, or 16)
 
-- [ ] **Livepresentation & demo** - According to schedule
+- [ ] Livepresentation & demo [[**According to schedule**]()]
+
+## 📅 Sunday (Dec 14)
+
+- [ ] Finalize weekly summary [[**Deadline: 23:59 (Sprint 6 end)**]()]
 
 [Back to Home](Home)

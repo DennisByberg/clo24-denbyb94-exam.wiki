@@ -8,6 +8,10 @@
 
 ## 📅 Friday (Dec 5)
 
-- [ ] **Slidedeck + demoskript + opponentfrågor** - Submit to Classroom by 16:00
+- [ ] Slidedeck + demoskript + opponentfrågor [[**Deadline: 16:00**]()]
+
+## 📅 Sunday (Dec 7)
+
+- [ ] Finalize weekly summary [[**Deadline: 23:59 (Sprint 5 end)**]()]
 
 [Back to Home](Home)
