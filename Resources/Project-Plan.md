@@ -93,6 +93,8 @@ Test accounts are prepared for both Customer and Admin roles to enable live demo
 
 ## 📝 Teacher Feedback
 
-> _Awaiting feedback from supervisor..._
+> **Marcus Medina Ramirez** • Personal Campus Mölndal • Nov 5
+>
+> Jag gillar verkligen att man kan boka tre olika saker, de flesta bokningsprojekt är för en sak bara, du har valt en mer realistisk variant. Awesome! Av erfarenhet så har jag och SQLAlchemy aldrig riktigt lyckats komma överens, så var försiktig med det lilla eländet. Den är bråkig! Även om en kollega retas med att säga att den fungerar bra om man konfigurerar den rätt 😡 FastAPi är najs och lätt att lära sig. Det låter som ett grymt projekt, 4 veckor för vild kodning låter som bra planerat med. Ser fram emot resultatet! Koda vilt!
 
 [Back to Home](Home)
