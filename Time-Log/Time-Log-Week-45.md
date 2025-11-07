@@ -2,18 +2,18 @@
 
 **November 3-9, 2025**
 
-| Day | Date       | Start | End   | Lunch | Activity        | Hours  |
-| --- | ---------- | ----- | ----- | ----- | --------------- | ------ |
-| Mon | 2025-11-03 | 09:00 | 16:00 | 1h    | Project work    | 6h     |
-| Tue | 2025-11-04 | 09:00 | 16:00 | 1h    | Project work    | 6h     |
-|     |            | 21:20 | 23:33 | -     | Python research | 2h     |
-| Wed | 2025-11-05 | 09:00 | 16:00 | 1h    | Project work    | 6h     |
-| Thu | 2025-11-06 | 10:15 | 16:03 | 1h    | Project work    | 4h 48m |
-|     |            | 19:10 | 22:17 | -     | Project work    | 3h 7m  |
-| Fri | 2025-11-07 | 09:40 | -     | -     | Project work    | -      |
-| Sat | 2025-11-08 | -     | -     | -     | Off             | 0h     |
-| Sun | 2025-11-09 | -     | -     | -     | Off             | 0h     |
+| Day | Date       | Start | End   | Lunch       | Activity        | Hours  |
+| --- | ---------- | ----- | ----- | ----------- | --------------- | ------ |
+| Mon | 2025-11-03 | 09:00 | 16:00 | 12:00-13:00 | Project work    | 6h 0m  |
+| Tue | 2025-11-04 | 09:00 | 16:00 | 12:00-13:00 | Project work    | 6h 0m  |
+|     |            | 21:20 | 23:33 | -           | Python research | 2h 13m |
+| Wed | 2025-11-05 | 09:00 | 16:00 | 12:00-13:00 | Project work    | 6h 0m  |
+| Thu | 2025-11-06 | 10:15 | 16:03 | 12:00-13:00 | Project work    | 4h 48m |
+|     |            | 19:10 | 22:17 | -           | Project work    | 3h 7m  |
+| Fri | 2025-11-07 | 09:40 | -     | 12:12-      | Project work    | -      |
+| Sat | 2025-11-08 | -     | -     | -           | Off             | 0h 0m  |
+| Sun | 2025-11-09 | -     | -     | -           | Off             | 0h 0m  |
 
-**Total:** 27h 55m
+**Total:** 28h 8m
 
 [Back to Home](Home)
