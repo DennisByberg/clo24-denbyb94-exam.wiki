@@ -11,8 +11,8 @@
 | Wed | 2025-10-29 | 09:00 | 16:00 | 12:00-13:00 | Project work    | 6h 0m  |
 | Thu | 2025-10-30 | 09:00 | 16:00 | 12:00-13:00 | Project work    | 6h 0m  |
 | Fri | 2025-10-31 | 09:00 | 16:00 | 12:00-13:00 | Project work    | 6h 0m  |
-| Sat | 2025-11-01 | -     | -     | -           | Off             | 0h 0m  |
-| Sun | 2025-11-02 | -     | -     | -           | Off             | 0h 0m  |
+| Sat | 2025-11-01 | -     | -     | (Weekend)   | (Weekend)       | 0h 0m  |
+| Sun | 2025-11-02 | -     | -     | (Weekend)   | (Weekend)       | 0h 0m  |
 
 **Total:** 32h 13m
 
