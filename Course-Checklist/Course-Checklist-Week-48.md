@@ -5,6 +5,12 @@
 - [ ] Prepare progress report #2
 - [ ] Create QA plan
 
+## 📅 Monday (Nov 24)
+
+- [ ] Review weekly goals and activities in school calendar
+- [ ] Create backlog items for Sprint 4
+- [ ] Update risk log for week 48
+
 ## 📅 Friday (Nov 28)
 
 - [ ] Progressrapport #2 + QA-plan [[**Deadline: 15:00**]()]

@@ -6,6 +6,12 @@
 - [ ] Prepare opposition feedback
 - [ ] Write final reflection
 
+## 📅 Monday (Dec 15)
+
+- [ ] Review weekly goals and activities in school calendar
+- [ ] Create backlog items for Sprint 7
+- [ ] Update risk log for week 51
+
 ## 📅 Friday (Dec 19)
 
 - [ ] Opposition & slutreflektion [[**Deadline: 15:00**]()]

@@ -7,6 +7,12 @@
 - [ ] Prepare appendices
 - [ ] Prepare for live presentation & demo
 
+## 📅 Monday (Dec 8)
+
+- [ ] Review weekly goals and activities in school calendar
+- [ ] Create backlog items for Sprint 6
+- [ ] Update risk log for week 50
+
 ## 📅 Thursday (Dec 11)
 
 - [ ] Slutrapport + engelskt abstract + bilagor [[**Deadline: 16:00**]()]

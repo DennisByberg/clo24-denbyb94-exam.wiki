@@ -8,6 +8,7 @@
 
 - [x] Review weekly goals and activities in school calendar
 - [x] Create backlog items for Sprint 2.
+- [x] Update risk log for week 46
 
 ## 📅 Sunday (Nov 16)
 

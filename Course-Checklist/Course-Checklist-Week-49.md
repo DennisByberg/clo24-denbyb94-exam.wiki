@@ -6,6 +6,12 @@
 - [ ] Write demo script
 - [ ] Prepare opponent questions
 
+## 📅 Monday (Dec 1)
+
+- [ ] Review weekly goals and activities in school calendar
+- [ ] Create backlog items for Sprint 5
+- [ ] Update risk log for week 49
+
 ## 📅 Friday (Dec 5)
 
 - [ ] Slidedeck + demoskript + opponentfrågor [[**Deadline: 16:00**]()]
