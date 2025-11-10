@@ -49,3 +49,16 @@
 | Week 49 | Dec 1-7, 2025        | ⏳ Upcoming    | 0h 0m   | [View Details](Time-Log-Week-49) |
 | Week 50 | Dec 8-14, 2025       | ⏳ Upcoming    | 0h 0m   | [View Details](Time-Log-Week-50) |
 | Week 51 | Dec 15-21, 2025      | ⏳ Upcoming    | 0h 0m   | [View Details](Time-Log-Week-51) |
+
+## 🚨 Risk Log
+
+| Week    | Period               | Status         | Details                        |
+| ------- | -------------------- | -------------- | ------------------------------ |
+| Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | [View Risks](Risk-Log-Week-44) |
+| Week 45 | Nov 3-9, 2025        | ✅ Completed   | [View Risks](Risk-Log-Week-45) |
+| Week 46 | Nov 10-16, 2025      | 🔄 In Progress | [View Risks](Risk-Log-Week-46) |
+| Week 47 | Nov 17-23, 2025      | ⏳ Upcoming    | [View Risks](Risk-Log-Week-47) |
+| Week 48 | Nov 24-30, 2025      | ⏳ Upcoming    | [View Risks](Risk-Log-Week-48) |
+| Week 49 | Dec 1-7, 2025        | ⏳ Upcoming    | [View Risks](Risk-Log-Week-49) |
+| Week 50 | Dec 8-14, 2025       | ⏳ Upcoming    | [View Risks](Risk-Log-Week-50) |
+| Week 51 | Dec 15-21, 2025      | ⏳ Upcoming    | [View Risks](Risk-Log-Week-51) |
