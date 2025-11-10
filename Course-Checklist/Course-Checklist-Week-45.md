@@ -13,11 +13,11 @@
 
 ## 📅 Friday (Nov 8)
 
-- [ ] Sprint Demo: 5-min demo + 2 min frågor per student
-- [ ] Anteckna highlights och blockerare inför nästa vecka
+- [x] Sprint Demo: 5-min demo + 2 min frågor per student
+- [x] Anteckna highlights och blockerare inför nästa vecka
 
 ## 📅 Sunday (Nov 9)
 
-- [ ] Finalize weekly summary [[**Deadline: 23:59**]()]
+- [x] Finalize weekly summary [[**Deadline: 23:59**]()]
 
 [Back to Home](Home)

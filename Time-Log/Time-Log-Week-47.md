@@ -1,0 +1,17 @@
+> Session-based time tracking for Week 47
+
+**November 17-23, 2025**
+
+| Day | Date       | Start | End | Lunch     | Activity  | Hours |
+| --- | ---------- | ----- | --- | --------- | --------- | ----- |
+| Mon | 2025-11-17 | -     | -   | -         | -         | -     |
+| Tue | 2025-11-18 | -     | -   | -         | -         | -     |
+| Wed | 2025-11-19 | -     | -   | -         | -         | -     |
+| Thu | 2025-11-20 | -     | -   | -         | -         | -     |
+| Fri | 2025-11-21 | -     | -   | -         | -         | -     |
+| Sat | 2025-11-22 | -     | -   | (Weekend) | (Weekend) | 0h 0m |
+| Sun | 2025-11-23 | -     | -   | (Weekend) | (Weekend) | 0h 0m |
+
+**Total:** 0h 0m
+
+[Back to Home](Home)
