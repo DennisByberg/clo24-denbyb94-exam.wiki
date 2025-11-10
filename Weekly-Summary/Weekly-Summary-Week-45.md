@@ -28,6 +28,6 @@ Thanks also to **Marcus Medina Ramirez** for quick feedback on the project plan.
 
 ## 🚀 Next Steps (Week 46)
 
-Week 46 focuses on the Backend PoC milestone. The main tasks include setting up FastAPI with PostgreSQL schema, implementing basic CRUD operations, and configuring Docker for the backend environment. Documentation deliverables include a feasibility study/PoC report along with updated risk and progress logs, all due Friday 14/11 at 15:00. Additionally, I need to complete the landing page with facility presentation that didn't get finished this week. The week will also include an on-site visit to ESS Group on Friday to discuss the project progress.
+Week 46 focuses on the Backend PoC milestone. The main tasks include setting up FastAPI with PostgreSQL schema, implementing basic CRUD operations, and configuring Docker for the backend environment. Additionally, I need to complete the landing page with facility presentation that didn't get finished this week. The week will also include an on-site visit to ESS Group on Friday at 09:00 to discuss the project progress.
 
 [Back to Home](Home)

@@ -2,13 +2,7 @@
 
 ## 📌 Weekly Tasks (Ongoing)
 
-- [ ] Work on PoC/Förstudie
-- [ ] Update risk log
-- [ ] Update progress log
-
-## 📅 Friday (Nov 14)
-
-- [ ] Förstudie/PoC + risklogg & progresslogg [[**Deadline: 15:00**]()]
+- [x] Work on Project
 
 ## 📅 Sunday (Nov 16)
 
