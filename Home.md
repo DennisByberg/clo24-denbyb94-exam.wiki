@@ -35,5 +35,6 @@
 
 | Week    | Period               | Status         | Hours   | Details                          |
 | ------- | -------------------- | -------------- | ------- | -------------------------------- |
-| Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | 32h     | [View Details](Time-Log-Week-44) |
-| Week 45 | Nov 3-9, 2025        | 🔄 In Progress | 34h 18m | [View Details](Time-Log-Week-45) |
+| Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | 32h 13m | [View Details](Time-Log-Week-44) |
+| Week 45 | Nov 3-9, 2025        | ✅ Completed   | 34h 18m | [View Details](Time-Log-Week-45) |
+| Week 46 | Nov 10-16, 2025      | 🔄 In Progress | 0h 0m   | [View Details](Time-Log-Week-46) |

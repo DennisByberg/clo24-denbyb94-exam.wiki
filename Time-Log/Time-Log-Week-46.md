@@ -1,0 +1,17 @@
+> Session-based time tracking for Week 46
+
+**November 10-16, 2025**
+
+| Day | Date       | Start | End | Lunch     | Activity     | Hours |
+| --- | ---------- | ----- | --- | --------- | ------------ | ----- |
+| Mon | 2025-11-10 | 09:15 | -   | -         | Project work | -     |
+| Tue | 2025-11-11 | -     | -   | -         | -            | -     |
+| Wed | 2025-11-12 | -     | -   | -         | -            | -     |
+| Thu | 2025-11-13 | -     | -   | -         | -            | -     |
+| Fri | 2025-11-14 | -     | -   | -         | -            | -     |
+| Sat | 2025-11-15 | -     | -   | (Weekend) | (Weekend)    | 0h 0m |
+| Sun | 2025-11-16 | -     | -   | (Weekend) | (Weekend)    | 0h 0m |
+
+**Total:** 0h 0m
+
+[Back to Home](Home)
