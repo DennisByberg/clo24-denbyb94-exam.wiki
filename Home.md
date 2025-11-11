@@ -43,7 +43,7 @@
 | ------- | -------------------- | -------------- | ------- | -------------------------------- |
 | Week 44 | Oct 27 - Nov 2, 2025 | ✅ Completed   | 32h 13m | [View Details](Time-Log-Week-44) |
 | Week 45 | Nov 3-9, 2025        | ✅ Completed   | 34h 18m | [View Details](Time-Log-Week-45) |
-| Week 46 | Nov 10-16, 2025      | 🔄 In Progress | 0h 0m   | [View Details](Time-Log-Week-46) |
+| Week 46 | Nov 10-16, 2025      | 🔄 In Progress | 13h 35m | [View Details](Time-Log-Week-46) |
 | Week 47 | Nov 17-23, 2025      | ⏳ Upcoming    | 0h 0m   | [View Details](Time-Log-Week-47) |
 | Week 48 | Nov 24-30, 2025      | ⏳ Upcoming    | 0h 0m   | [View Details](Time-Log-Week-48) |
 | Week 49 | Dec 1-7, 2025        | ⏳ Upcoming    | 0h 0m   | [View Details](Time-Log-Week-49) |
@@ -71,3 +71,4 @@
 | ------ | --------------- | ------------ | ------------------------------------------------------------------------------------ |
 | 01     | Getting Started | ✅ Completed | [View](https://github.com/DennisByberg/learning-python/tree/main/01-getting-started) |
 | 02     | Primitive Types | ✅ Completed | [View](https://github.com/DennisByberg/learning-python/tree/main/02-primitive-types) |
+| 03     | Control Flow    | ✅ Completed | [View](https://github.com/DennisByberg/learning-python/tree/main/03-control-flow)    |
