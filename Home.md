@@ -62,3 +62,12 @@
 | Week 49 | Dec 1-7, 2025        | ⏳ Upcoming    | [View Risks](Risk-Log-Week-49) |
 | Week 50 | Dec 8-14, 2025       | ⏳ Upcoming    | [View Risks](Risk-Log-Week-50) |
 | Week 51 | Dec 15-21, 2025      | ⏳ Upcoming    | [View Risks](Risk-Log-Week-51) |
+
+## 📖 My Learning Journey
+
+### Python
+
+| Module | Topic           | Status       | Repository                                                                           |
+| ------ | --------------- | ------------ | ------------------------------------------------------------------------------------ |
+| 01     | Getting Started | ✅ Completed | [View](https://github.com/DennisByberg/learning-python/tree/main/01-getting-started) |
+| 02     | Primitive Types | ✅ Completed | [View](https://github.com/DennisByberg/learning-python/tree/main/02-primitive-types) |
