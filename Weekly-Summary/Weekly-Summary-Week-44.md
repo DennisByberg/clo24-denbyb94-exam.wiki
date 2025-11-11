@@ -15,7 +15,7 @@ The first week focused on establishing a solid project foundation with clear str
 - Documented course objectives and expectations
 - Established weekly tracking structure with separate checklist and summary files
 - Set up GitHub project backlog connected to repository (not populated yet)
-- Contacted LIA placement and received approval for project approach in one-hour meeting
+- Contacted internship placement and received approval for project approach in one-hour meeting
 
 ## 💭 Reflection
 

@@ -18,7 +18,7 @@ Week 45 focused on establishing a robust development environment and documentati
 
 ## 💭 Reflection
 
-This week was intense with some new tools to learn. Writing ADRs for every technology choice was time-consuming but forced me to think critically instead of blindly following tutorials. It was fun exploring new tools like Bun and Husky, and enjoyable to work with frontend development again after not doing it for a while. Getting the project plan approved and the ESS Group's engagement gave me confidence and motivation to build something valuable for my upcoming LIA.
+This week was intense with some new tools to learn. Writing ADRs for every technology choice was time-consuming but forced me to think critically instead of blindly following tutorials. It was fun exploring new tools like Bun and Husky, and enjoyable to work with frontend development again after not doing it for a while. Getting the project plan approved and the ESS Group's engagement gave me confidence and motivation to build something valuable for my upcoming internship.
 
 ## 🙏 Acknowledgments
 

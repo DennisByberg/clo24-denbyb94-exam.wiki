@@ -9,7 +9,7 @@
 
 **Title:** Full-stack Web Platform for ESS Group's New Facility – From .NET to Python
 
-**Summary:** Develop a web platform for ESS Group's new restaurant/spa/event facility with booking system and user management. Learn Python/FastAPI before LIA internship at ESS Group.
+**Summary:** Develop a web platform for ESS Group's new restaurant/spa/event facility with booking system and user management. Learn Python/FastAPI before internship internship at ESS Group.
 
 ## 🎯 Goals & Deliverables
 
@@ -27,7 +27,7 @@
 
 ## 👥 Stakeholders & Target Audience
 
-The project's primary target audience is end users who will book services (customers, members, and administrators). Secondary stakeholders include ESS Group as LIA host and Marcus Medina Ramirez as supervisor.
+The project's primary target audience is end users who will book services (customers, members, and administrators). Secondary stakeholders include ESS Group as internship host and Marcus Medina Ramirez as supervisor.
 
 ## 🔍 Scope
 

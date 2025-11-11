@@ -8,7 +8,7 @@
 
 ESS Group is planning to open a new restaurant/spa/event facility and needs a modern web platform for presentation, bookings, and user management with login functionality. This is a simulated scenario where content and images will be AI-generated to create a realistic project environment.
 
-I need to learn their tech stack before starting my LIA internship (January 2026) to be able to contribute productively from day one.
+I need to learn their tech stack before starting my internship (January 2026) to be able to contribute productively from day one.
 
 ## 🛠️ Technology & Tools to Learn
 
@@ -17,7 +17,7 @@ I need to learn their tech stack before starting my LIA internship (January 2026
 - **Next.js, Mantine, Tanstack Query** - (frontend)
 - **Docker & Azure App Service** - (deployment)
 
-Python is relevant to learn as it's ESS Group's primary backend stack, and by mastering this before LIA, I can contribute productively from day one instead of spending valuable internship time on basic learning.
+Python is relevant to learn as it's ESS Group's primary backend stack, and by mastering this before internship, I can contribute productively from day one instead of spending valuable internship time on basic learning.
 
 ## 🎨 Expected End Result
 
@@ -25,7 +25,7 @@ A functioning website with presentation, booking system, and login for customers
 
 ## 📚 Learning Objectives (Personal)
 
-My goal is to connect my full-stack development by building a complete system. I want to compare Python/FastAPI with my .NET background, see how different ORM tools work, and further develop my frontend knowledge in React by working with Next.js. We have also used CI/CD during this education, but now it should be done efficiently. The goal is to master the entire workflow before LIA.
+My goal is to connect my full-stack development by building a complete system. I want to compare Python/FastAPI with my .NET background, see how different ORM tools work, and further develop my frontend knowledge in React by working with Next.js. We have also used CI/CD during this education, but now it should be done efficiently. The goal is to master the entire workflow before internship.
 
 ## ⚠️ Initial Risks & Dependencies
 
