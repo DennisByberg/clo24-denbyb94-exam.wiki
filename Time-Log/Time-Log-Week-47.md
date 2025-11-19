@@ -7,13 +7,13 @@
 | Mon | 2025-11-17 | 10:00 | 17:00 | 12:02-13:13 | Project planning, spike & work | 5h 49m     |
 |     |            | 20:33 | 23:00 | -           | Project spike                  | 2h 27m     |
 |     |            |       |       |             |                                | **8h 16m** |
-| Tue | 2025-11-18 | 09:30 | -     | -           | Project spike                  | -          |
-| Wed | 2025-11-19 | -     | -     | -           | -                              | -          |
+| Tue | 2025-11-18 | 09:30 | 17:00 | 12:00-13:00 | Project spike                  | 6h 30m     |
+| Wed | 2025-11-19 | 09:30 | -     | -           | Project spike                  | -          |
 | Thu | 2025-11-20 | -     | -     | -           | -                              | -          |
 | Fri | 2025-11-21 | -     | -     | -           | -                              | -          |
 | Sat | 2025-11-22 | -     | -     | (Weekend)   | (Weekend)                      | 0h 0m      |
 | Sun | 2025-11-23 | -     | -     | (Weekend)   | (Weekend)                      | 0h 0m      |
 
-**Total:** 8h 16m
+**Total:** 14h 46m
 
 [Back to Home](Home)
