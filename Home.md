@@ -74,3 +74,4 @@
 | 03     | Control Flow    | ✅ Completed | [View](https://github.com/DennisByberg/learning-python/tree/main/03-control-flow)    |
 | 04     | Functions       | ✅ Completed | [View](https://github.com/DennisByberg/learning-python/tree/main/04-functions)       |
 | 05     | Data Structures | ✅ Completed | [View](https://github.com/DennisByberg/learning-python/tree/main/05-data-structures) |
+| 06     | Exceptions      | ✅ Completed | [View](https://github.com/DennisByberg/learning-python/tree/main/06-exceptions)      |
