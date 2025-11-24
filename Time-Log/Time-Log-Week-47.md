@@ -14,8 +14,10 @@
 | Thu | 2025-11-20 | 09:00 | 16:30 | 12:00-13:00 | Project work                   | 6h 30m      |
 | Fri | 2025-11-21 | 12:50 | 15:00 | -           | Project work                   | 2h 10m      |
 | Sat | 2025-11-22 | -     | -     | (Weekend)   | (Weekend)                      | 0h 0m       |
-| Sun | 2025-11-23 | 09:46 | -     | -           | Project work                   | -           |
+| Sun | 2025-11-23 | 09:46 | 13:30 | -           | Project work                   | 3h 44m      |
+|     |            | 20:00 | 00:00 | -           | Project work                   | 4h 0m       |
+|     |            |       |       |             |                                | **7h 44m**  |
 
-**Total:** 34h 56m
+**Total:** 46h 40m
 
 [Back to Home](Home)
