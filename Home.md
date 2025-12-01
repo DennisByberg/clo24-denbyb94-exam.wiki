@@ -19,8 +19,8 @@
 | Week 45 | Nov 3-9, 2025        | ✅ Completed   | [View Summary](Weekly-Summary-Week-45) |
 | Week 46 | Nov 10-16, 2025      | ✅ Completed   | [View Summary](Weekly-Summary-Week-46) |
 | Week 47 | Nov 17-23, 2025      | ✅ Completed   | [View Summary](Weekly-Summary-Week-47) |
-| Week 48 | Nov 24-30, 2025      | 🔄 In Progress | [View Summary](Weekly-Summary-Week-48) |
-| Week 49 | Dec 1-7, 2025        | ⏳ Upcoming    | [View Summary](Weekly-Summary-Week-49) |
+| Week 48 | Nov 24-30, 2025      | ✅ Completed   | [View Summary](Weekly-Summary-Week-48) |
+| Week 49 | Dec 1-7, 2025        | 🔄 In Progress | [View Summary](Weekly-Summary-Week-49) |
 | Week 50 | Dec 8-14, 2025       | ⏳ Upcoming    | [View Summary](Weekly-Summary-Week-50) |
 | Week 51 | Dec 15-21, 2025      | ⏳ Upcoming    | [View Summary](Weekly-Summary-Week-51) |
 
@@ -32,8 +32,8 @@
 | Week 45 | Nov 3-9, 2025      | ✅ Completed   | [View Checklist](Course-Checklist-Week-45) |
 | Week 46 | Nov 10-16, 2025    | ✅ Completed   | [View Checklist](Course-Checklist-Week-46) |
 | Week 47 | Nov 17-23, 2025    | ✅ Completed   | [View Checklist](Course-Checklist-Week-47) |
-| Week 48 | Nov 24-30, 2025    | 🔄 In Progress | [View Checklist](Course-Checklist-Week-48) |
-| Week 49 | Dec 1-7, 2025      | ⏳ Upcoming    | [View Checklist](Course-Checklist-Week-49) |
+| Week 48 | Nov 24-30, 2025    | ✅ Completed   | [View Checklist](Course-Checklist-Week-48) |
+| Week 49 | Dec 1-7, 2025      | 🔄 In Progress | [View Checklist](Course-Checklist-Week-49) |
 | Week 50 | Dec 8-14, 2025     | ⏳ Upcoming    | [View Checklist](Course-Checklist-Week-50) |
 | Week 51 | Dec 15-21, 2025    | ⏳ Upcoming    | [View Checklist](Course-Checklist-Week-51) |
 
@@ -45,8 +45,8 @@
 | Week 45 | Nov 3-9, 2025        | ✅ Completed   | 34h 18m | [View Details](Time-Log-Week-45) |
 | Week 46 | Nov 10-16, 2025      | ✅ Completed   | 16h 40m | [View Details](Time-Log-Week-46) |
 | Week 47 | Nov 17-23, 2025      | ✅ Completed   | 46h 40m | [View Details](Time-Log-Week-47) |
-| Week 48 | Nov 24-30, 2025      | 🔄 In Progress | 0h 0m   | [View Details](Time-Log-Week-48) |
-| Week 49 | Dec 1-7, 2025        | ⏳ Upcoming    | 0h 0m   | [View Details](Time-Log-Week-49) |
+| Week 48 | Nov 24-30, 2025      | ✅ Completed   | 29h 7m  | [View Details](Time-Log-Week-48) |
+| Week 49 | Dec 1-7, 2025        | 🔄 In Progress | 9h 0m   | [View Details](Time-Log-Week-49) |
 | Week 50 | Dec 8-14, 2025       | ⏳ Upcoming    | 0h 0m   | [View Details](Time-Log-Week-50) |
 | Week 51 | Dec 15-21, 2025      | ⏳ Upcoming    | 0h 0m   | [View Details](Time-Log-Week-51) |
 
@@ -58,8 +58,8 @@
 | Week 45 | Nov 3-9, 2025        | ✅ Completed   | [View Risks](Risk-Log-Week-45) |
 | Week 46 | Nov 10-16, 2025      | ✅ Completed   | [View Risks](Risk-Log-Week-46) |
 | Week 47 | Nov 17-23, 2025      | ✅ Completed   | [View Risks](Risk-Log-Week-47) |
-| Week 48 | Nov 24-30, 2025      | 🔄 In Progress | [View Risks](Risk-Log-Week-48) |
-| Week 49 | Dec 1-7, 2025        | ⏳ Upcoming    | [View Risks](Risk-Log-Week-49) |
+| Week 48 | Nov 24-30, 2025      | ✅ Completed   | [View Risks](Risk-Log-Week-48) |
+| Week 49 | Dec 1-7, 2025        | 🔄 In Progress | [View Risks](Risk-Log-Week-49) |
 | Week 50 | Dec 8-14, 2025       | ⏳ Upcoming    | [View Risks](Risk-Log-Week-50) |
 | Week 51 | Dec 15-21, 2025      | ⏳ Upcoming    | [View Risks](Risk-Log-Week-51) |
 

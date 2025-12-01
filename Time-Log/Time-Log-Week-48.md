@@ -11,10 +11,10 @@
 |     |            |       |       |             |                                         | **6h 12m**  |
 | Wed | 2025-11-26 |       |       |             | Internship site visit (no project time) | 0h 0m       |
 | Thu | 2025-11-27 | 09:00 | 17:00 | 11:00-12:00 | Project work                            | 8h 0m       |
-| Fri | 2025-11-28 | 09:30 |       |             | Project work                            |             |
+| Fri | 2025-11-28 | 09:30 | 15:00 | 12:00-13:00 | Project work                            | 4h 30m      |
 | Sat | 2025-11-29 | -     | -     | (Weekend)   | (Weekend)                               | 0h 0m       |
 | Sun | 2025-11-30 | -     | -     | (Weekend)   | (Weekend)                               | 0h 0m       |
 
-**Total:** 24h 37m
+**Total:** 29h 7m
 
 [Back to Home](Home)

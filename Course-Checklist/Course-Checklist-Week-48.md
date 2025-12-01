@@ -8,6 +8,6 @@
 
 ## 📅 Sunday (Nov 30)
 
-- [ ] Finalize weekly summary [[**Deadline: 23:59 (Sprint 4 end)**]()]
+- [x] Finalize weekly summary [[**Deadline: 23:59 (Sprint 4 end)**]()]
 
 [Back to Home](Home)
